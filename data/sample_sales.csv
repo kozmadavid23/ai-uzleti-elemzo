@@ -1,0 +1,19 @@
+date,product,category,region,units_sold,unit_price,revenue
+2026-01-05,AI Chatbot Setup,Service,Budapest,3,150000,450000
+2026-01-07,Prompt Optimization Package,Service,Debrecen,5,60000,300000
+2026-01-10,Workflow Automation (n8n),Service,Budapest,2,220000,440000
+2026-01-12,AI Chatbot Setup,Service,Szeged,1,150000,150000
+2026-01-15,Data Dashboard,Product,Debrecen,4,90000,360000
+2026-01-18,Prompt Optimization Package,Service,Pécs,3,60000,180000
+2026-01-20,Workflow Automation (n8n),Service,Debrecen,6,220000,1320000
+2026-01-22,AI Chatbot Setup,Service,Budapest,2,150000,300000
+2026-01-25,Data Dashboard,Product,Szeged,2,90000,180000
+2026-01-28,Market Research Report,Service,Budapest,1,120000,120000
+2026-02-02,Workflow Automation (n8n),Service,Budapest,4,220000,880000
+2026-02-05,AI Chatbot Setup,Service,Debrecen,3,150000,450000
+2026-02-09,Prompt Optimization Package,Service,Szeged,7,60000,420000
+2026-02-14,Data Dashboard,Product,Pécs,1,90000,90000
+2026-02-18,Market Research Report,Service,Debrecen,2,120000,240000
+2026-02-21,Workflow Automation (n8n),Service,Szeged,3,220000,660000
+2026-02-25,AI Chatbot Setup,Service,Pécs,1,150000,150000
+2026-02-28,Prompt Optimization Package,Service,Budapest,4,60000,240000

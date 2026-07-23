@@ -1,0 +1,15 @@
+# Titkok - SOHA ne kerüljenek fel GitHub-ra
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generált riportok (opcionális - ha szeretnéd, hogy lássák a mintariportot, vedd ki ezt a sort)
+reports/*.md
+!reports/.gitkeep
+
+# OS
+.DS_Store
